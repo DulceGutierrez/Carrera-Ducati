@@ -1,0 +1,55 @@
+<div class="login-container">
+  <div class="header-brand">
+    <img src="assets/img/logo-marcas.svg" alt="Carrera Ducati" class="logo-marcas" />
+    <img src="assets/img/liston-img.svg" alt="Listón Ducati" class="liston" />
+  </div>
+
+  <div class="promo-img">
+    <img src="assets/img/login-img.png" alt="Gafas Carrera Ducati" />
+  </div>
+
+  <div class="promo-text text-center">
+    <h3>COMPRA <span>ACELERA</span> y <span>GANA</span> con <strong>CARRERA</strong></h3>
+  </div>
+
+  <div class="form-section">
+    <h4 class="titulo">INICIO DE SESIÓN</h4>
+
+    <form>
+      <div class="mb-3">
+        <input type="email" class="form-control" placeholder="Correo electrónico" />
+      </div>
+
+      <div class="mb-3 password-group position-relative">
+        <input
+          [type]="hide ? 'password' : 'text'"
+          class="form-control"
+          placeholder="Contraseña"
+        />
+        <button
+          type="button"
+          class="btn-eye"
+          (click)="hide = !hide"
+          aria-label="Mostrar/Ocultar contraseña"
+        >
+          <img src="assets/img/ver-icon.svg" alt="Ver" />
+        </button>
+      </div>
+
+      <a href="#" class="forgot">Recupera tu contraseña</a>
+
+      <button type="button" class="btn btn-danger w-100 mt-3">INGRESAR</button>
+    </form>
+
+    <hr class="divider" />
+
+    <p class="text-center cuenta">
+      ¿Aún no tienes una cuenta?
+      <a routerLink="/registro">Regístrate</a>
+    </p>
+
+    <div class="bottom-liston text-center">
+      <img src="assets/img/liston-img.svg" alt="Listón inferior" />
+    </div>
+  </div>
+</div>

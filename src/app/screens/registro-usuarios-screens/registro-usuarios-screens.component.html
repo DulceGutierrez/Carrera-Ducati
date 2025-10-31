@@ -1,0 +1,68 @@
+<div class="register-container">
+  <div class="header-brand">
+    <img src="assets/img/logo-marcas.svg" alt="Carrera Ducati" class="logo-marcas" />
+    <img src="assets/img/liston-img.svg" alt="Listón Ducati" class="liston" />
+  </div>
+
+  <div class="promo-img">
+    <img src="assets/img/login-img.png" alt="Gafas Carrera Ducati" />
+  </div>
+
+  <div class="promo-text text-center">
+    <h3>COMPRA <span>ACELERA</span> y <span>GANA</span> con <strong>CARRERA</strong></h3>
+  </div>
+
+  <div class="form-section">
+    <h4 class="titulo">REGÍSTRATE</h4>
+
+    <form>
+      <div class="mb-2"><input type="text" class="form-control" placeholder="Nombre" /></div>
+      <div class="mb-2"><input type="text" class="form-control" placeholder="Apellidos" /></div>
+      <div class="mb-2"><input type="email" class="form-control" placeholder="Correo electrónico" /></div>
+
+      <div class="mb-2 position-relative password-group">
+        <input
+          [type]="hide ? 'password' : 'text'"
+          class="form-control"
+          placeholder="Contraseña"
+        />
+        <button type="button" class="btn-eye" (click)="hide = !hide">
+          <img src="assets/img/ver-icon.svg" alt="Ver" />
+        </button>
+      </div>
+
+      <div class="mb-2"><input type="tel" class="form-control" placeholder="Teléfono" /></div>
+      <div class="mb-2"><input type="text" class="form-control" placeholder="Ciudad" /></div>
+
+      <div class="mb-2 select-wrapper">
+        <select class="form-select" aria-label="Edad">
+          <option value="" disabled selected>Edad</option>
+          <option>18-25</option>
+          <option>26-35</option>
+          <option>36-45</option>
+          <option>46+</option>
+        </select>
+      </div>
+
+      <div class="form-check my-2">
+        <input class="form-check-input" type="checkbox" id="terms" />
+        <label class="form-check-label" for="terms">
+          Acepto los <a href="#">Términos y Condiciones</a>
+        </label>
+      </div>
+
+      <button type="button" class="btn btn-danger w-100 mt-3">REGISTRARME</button>
+    </form>
+
+    <hr class="divider" />
+
+    <p class="text-center cuenta">
+      ¿Ya tienes una cuenta?
+      <a routerLink="/">Inicia sesión</a>
+    </p>
+
+    <div class="bottom-liston text-center">
+      <img src="assets/img/liston-img.svg" alt="Listón inferior" />
+    </div>
+  </div>
+</div>

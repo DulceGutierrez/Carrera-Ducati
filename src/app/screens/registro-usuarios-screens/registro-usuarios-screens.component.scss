@@ -1,0 +1,70 @@
+@import '../login-screen/login-screen.component.scss';
+
+.register-container {
+  @extend .login-container;
+
+  .form-section {
+    .titulo {
+      margin-bottom: 1rem;
+    }
+
+    .form-check-label {
+      font-size: 0.85rem;
+
+      a {
+        color: $ducc-red;
+        font-weight: 600;
+        text-decoration: none;
+      }
+    }
+
+
+    .select-wrapper {
+      position: relative;
+
+      .form-select {
+        border: 1px solid #000;
+        border-radius: 4px;
+        padding: 0.75rem 1rem;
+        font-size: 0.9rem;
+        background-color: #fff;
+        color: rgb(77, 77, 72);
+        appearance: none;
+        background-image: url("data:image/svg+xml;utf8,<svg fill='black' height='12' width='12' xmlns='http://www.w3.org/2000/svg'><path d='M0 0h12l-6 8z'/></svg>");
+        background-repeat: no-repeat;
+        background-position: right 1rem center;
+        background-size: 12px;
+        cursor: pointer;
+      }
+
+      .form-select:focus {
+        outline: none;
+        box-shadow: none;
+        border-color: #000;
+      }
+    }
+  }
+}
+
+.custom-select {
+  position: relative;
+
+  .form-control {
+    border: 1px solid #000;
+    border-radius: 4px;
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+    background-color: #fff;
+    cursor: pointer;
+  }
+
+  .arrow {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1rem;
+    color: #000;
+    pointer-events: none;
+  }
+}

@@ -19,7 +19,7 @@
           "options": {
             "outputPath": "dist/app-carrera-ducati-frontend",
             "index": "src/index.html",
-            "main": "src/main.ts",
+            "main": "src/main.ts", 
             "polyfills": [
               "zone.js"
             ],
@@ -30,10 +30,14 @@
               "src/assets"
             ],
             "styles": [
-              "src/styles.scss"
+              "src/styles.scss",
+              "node_modules/bootstrap/dist/css/bootstrap.min.css"
             ],
-            "scripts": []
+            "scripts": [
+              "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"
+            ]
           },
+
           "configurations": {
             "production": {
               "budgets": [
@@ -100,5 +104,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "35a25365-e115-493e-bfc7-b08d924fd81e"
   }
 }

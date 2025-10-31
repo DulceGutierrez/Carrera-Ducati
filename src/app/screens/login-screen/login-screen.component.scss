@@ -1,0 +1,122 @@
+$ducc-red: #c8102e;
+$gray-text: #555;
+
+.login-container {
+  background: #fff;
+  min-height: 100vh;
+  padding: 1rem;
+  max-width: 420px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header-brand {
+  text-align: center;
+
+  .logo-marcas {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .liston {
+    margin-top: 0.25rem;
+    width: 40px;
+  }
+}
+
+.promo-img {
+  margin-top: 1rem;
+
+  img {
+    width: 100%;
+    border-radius: 4px;
+  }
+}
+
+.promo-text {
+  margin: 1rem 0;
+
+  h3 {
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1.3;
+
+    span {
+      color: $ducc-red;
+    }
+  }
+}
+
+.form-section {
+  width: 100%;
+
+  .titulo {
+    font-weight: 700;
+    margin: 1.2rem 0 1rem;
+    text-align: center;
+  }
+
+  .form-control {
+    border: 1px solid #000;
+    border-radius: 4px;
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .password-group {
+    .btn-eye {
+      background: none;
+      border: none;
+      position: absolute;
+      top: 50%;
+      right: 0.75rem;
+      transform: translateY(-50%);
+      padding: 0;
+      img {
+        width: 20px;
+        opacity: 0.6;
+      }
+    }
+  }
+
+  .forgot {
+    display: inline-block;
+    color: $ducc-red;
+    font-size: 0.85rem;
+    text-decoration: none;
+  }
+
+  .btn-danger {
+    background-color: $ducc-red;
+    border: none;
+    font-weight: 600;
+  }
+
+  .divider {
+    margin: 1.5rem 0;
+    border-top: 1px solid #ccc;
+  }
+
+  .cuenta {
+    font-size: 0.9rem;
+
+    a {
+      color: $ducc-red;
+      font-weight: 600;
+      text-decoration: none;
+    }
+  }
+
+  .bottom-liston img {
+    width: 35px;
+    margin-top: 1rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .login-container {
+    max-width: 380px;
+  }
+}
